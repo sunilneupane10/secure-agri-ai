@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure AI Agriculture</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Secure AI for Smart Agriculture</h1>
+
+        <p>
+            This system analyses agricultural sensor data to predict crop health
+            and support safer, data-driven farming decisions.
+        </p>
+
+        <h2>System Overview</h2>
+
+        <div class="image-grid">
+            <img src="/static/images/farm1.jpeg" alt="Smart farming">
+            <img src="/static/images/farm2.jpeg" alt="Agriculture monitoring">
+        </div>
+
+        <div class="card">
+            <h2>What This System Does</h2>
+            <p>
+                The system allows users to upload farm sensor data in CSV format.
+                It then uses a machine learning model to predict whether the crop
+                condition is healthy or unhealthy.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>How It Works</h2>
+            <p>
+                The uploaded data is processed using Python. A Decision Tree model
+                analyses values such as temperature, humidity, soil moisture,
+                rainfall, and nutrient levels to make a crop health prediction.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Security Feature</h2>
+            <p>
+                A SHA-256 hash is generated for every uploaded file. This acts as
+                a digital fingerprint and helps verify whether the data has been
+                changed or tampered with.
+            </p>
+        </div>
+
+        <a href="/upload">
+            <button>Upload Farm Data</button>
+        </a>
+    </div>
+</body>
+</html>

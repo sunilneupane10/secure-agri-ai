@@ -1,0 +1,13 @@
+temperature,humidity,soil_moisture,rainfall,nitrogen,phosphorus,potassium,crop_health
+25,60,30,100,40,20,30,Healthy
+30,70,20,80,35,15,25,Unhealthy
+28,65,25,90,38,18,28,Healthy
+35,80,15,60,30,12,20,Unhealthy
+22,55,35,110,42,22,32,Healthy
+27,68,22,85,36,17,26,Unhealthy
+24,58,33,105,41,21,31,Healthy
+32,75,18,70,33,14,23,Unhealthy
+26,62,28,95,39,19,29,Healthy
+34,78,16,65,31,13,21,Unhealthy
+23,57,34,108,43,23,33,Healthy
+29,69,21,82,37,16,27,Unhealthy

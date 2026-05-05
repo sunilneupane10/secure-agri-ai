@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Farm Data</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Upload Farm Sensor Data</h1>
+
+        <p>
+            Upload a CSV file containing farm sensor readings. The system will
+            analyse the data, predict crop health, display trends, and generate
+            a security hash.
+        </p>
+
+        <div class="card">
+            <h2>Required Data Fields</h2>
+            <p>
+                Your CSV file must contain the following columns:
+            </p>
+            <p>
+                temperature, humidity, soil_moisture, rainfall,
+                nitrogen, phosphorus, potassium, crop_health
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Example Row</h2>
+            <p>
+                25, 60, 30, 100, 40, 20, 30, Healthy
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>What Happens After Upload</h2>
+            <p>
+                The system reads the dataset, trains a machine learning model,
+                predicts crop health, creates a data visualisation, and generates
+                a SHA-256 hash for data integrity checking.
+            </p>
+        </div>
+
+        <form method="POST" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".csv" required>
+            <br><br>
+            <button type="submit">Analyse Data</button>
+        </form>
+
+        <br>
+        <a href="/">Back to Home</a>
+    </div>
+</body>
+</html>
